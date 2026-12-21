@@ -117,7 +117,7 @@ neighbouring handler in `internal/controller/restapi/v1/pet.go`.
 
 `docs/openapi.json` is hand-written and is the single source of truth for the `/v1` surface — there
 is no codegen step generating it from annotations. The owner's frontend template consumes this spec
-with `@hey-api/openapi-ts` and Zod response validation, generating a typed client against it. Three
+with Kubb and Zod response validation, generating a typed client against it. Three
 names in that spec must never be renamed, because the frontend's old Swagger-Petstore-based client
 already used them and the frontend is not touched when this spec changes:
 
