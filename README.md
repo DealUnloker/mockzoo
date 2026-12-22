@@ -140,7 +140,7 @@ The OpenAPI 3.1 specification is hand-written and lives at [`docs/openapi.json`]
 and served verbatim at `GET /v1/openapi.json`. A browsable reference UI
 ([Scalar](https://github.com/scalar/scalar), loaded from a CDN) is served at `GET /docs`.
 
-The spec is consumed by [`@hey-api/openapi-ts`](https://heyapi.dev/) with Zod response validation
+The spec is consumed by [Kubb](https://kubb.dev/) with Zod response validation
 on the frontend side, so it must exactly match runtime behavior. `getPetById` / the `petId`
 parameter / the `Pet` schema name are a hard compatibility contract — see
 [`AGENTS.md`](AGENTS.md) for why they must never be renamed. There is no codegen step: any handler
